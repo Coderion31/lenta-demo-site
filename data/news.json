@@ -1,65 +1,65 @@
 {
- "updatedAt": "2026-12-08T00:00:14.851Z",
+ "updatedAt": "2026-12-08T10:45:55.716Z",
  "items": [
   {
-   "title": "Депутат Водолацкий: Драпатый работает на истребление населения Украины",
-   "url": "https://russiatoday.ru/ussr/news/1719843-deputat-vodolackii-drapatyi?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-   "source": "RT",
-   "published": 1796687974000
-  },
-  {
-   "title": "Владелец крокодила Кузи из Новосибирска решил подать жалобу на изъятие",
-   "url": "https://vz.ru/news/2026/12/8/1485773.html",
-   "source": "Взгляд",
-   "published": 1796687915000
-  },
-  {
-   "title": "Стало известно, что препятствует переходу Луиса Энрике из «Зенита» в «Рому»",
-   "url": "https://www.championat.com/football/news-6730898-stalo-izvestno-chto-prepyatstvuet-perehodu-luisa-enrike-iz-zenita-v-romu.html",
-   "source": "Чемпионат",
-   "published": 1796687911000
-  },
-  {
-   "title": "Подполье на Украине нашло радикальный способ борьбы с отловом мобилизованных",
-   "url": "https://lenta.ru/news/2026/12/08/podpolie-na-ukraine-nashlo-radikalnyy-sposob-borby-s-otlovom-mobilizovannyh/",
-   "source": "Лента.ру",
-   "published": 1796687882000
-  },
-  {
-   "title": "В МВД рассказали, когда нужно проходить медкомиссию при замене прав",
-   "url": "https://ria.ru/20261208/mvd-2136838025.html",
-   "source": "РИА Новости",
-   "published": 1796687866000
-  },
-  {
-   "title": "В России обвинили Драпатого в истреблении украинцев",
-   "url": "https://lenta.ru/news/2026/12/08/v-rossii-obvinili-drapatogo-v-istreblenii-ukraintsev/",
-   "source": "Лента.ру",
-   "published": 1796687839000
-  },
-  {
-   "title": "Зеленский попросил Запад ускорить поставки систем ПВО и ракет для Patriot",
-   "url": "https://tvzvezda.ru/news/2026128250-9lDvJ.html",
-   "source": "Звезда",
-   "published": 1796687834000
-  },
-  {
-   "title": "Ульянов провел встречу с главой МАГАТЭ Гросси",
-   "url": "https://iz.ru/2215170/2026-12-08/ulianov-provel-vstrechu-s-glavoi-magate-grossi",
-   "source": "Известия",
-   "published": 1796687771000
-  },
-  {
-   "title": "Документы USAID раскрыли планы использовать YouTube для влияния в России",
-   "url": "https://vz.ru/news/2026/12/8/1485772.html",
-   "source": "Взгляд",
-   "published": 1796687664000
-  },
-  {
-   "title": "В России разрешат новый способ подтверждения звания ветерана труда",
-   "url": "https://www.mk.ru/social/2026/12/08/v-rossii-razreshat-novyy-sposob-podtverzhdeniya-zvaniya-veterana-truda.html",
+   "title": "Германия — Муниципальный синдром",
+   "url": "https://www.mknews.de/politics/2026/12/08/germaniya-municipalnyy-sindrom.html",
    "source": "МК",
-   "published": 1796687647000
+   "published": 1796733263000
+  },
+  {
+   "title": "Нарышкин: Зависимость мировой экономики от стран Юга усилилась из-за ИИ",
+   "url": "https://vz.ru/news/2026/12/8/1486004.html",
+   "source": "Взгляд",
+   "published": 1796726756000
+  },
+  {
+   "title": "Евролиги предложила включить ЦСКА в новый турнир НБА, пишут СМИ",
+   "url": "https://ria.ru/20261208/evroliga-2136937752.html",
+   "source": "РИА Новости",
+   "published": 1796726696000
+  },
+  {
+   "title": "В Кремле назвали враждебным шагом предоставление ФРГ разведданных ВСУ",
+   "url": "https://tvzvezda.ru/news/20261281342-VFIPq.html",
+   "source": "Звезда",
+   "published": 1796726657000
+  },
+  {
+   "title": "Эксперт Трахтман: тренд на \"ферритиновое лицо\" грозит сердечной недостаточностью",
+   "url": "https://www.m24.ru/news/08122026/973428",
+   "source": "Москва 24",
+   "published": 1796726640000
+  },
+  {
+   "title": "Казаки бригады Платова сообщили об уничтожении 49 пунктов управления БПЛА",
+   "url": "https://life.ru/p/kazaki-brigady-platova-soobschili-ob-unichtozhenii-49-punktov-upravleniya-bpla",
+   "source": "Life",
+   "published": 1796726637000
+  },
+  {
+   "title": "Эксперт Выломов прокомментировал договоренности \"Самолета\" с кредиторами",
+   "url": "https://tass.ru/ekonomika/28395259",
+   "source": "ТАСС",
+   "published": 1796726624000
+  },
+  {
+   "title": "Песков: дата следующего визита Уиткоффа и Кушнера неизвестна",
+   "url": "https://www.vedomosti.ru/politics/news/2026/12/08/1418946-data-vizita-uitkoffa",
+   "source": "Ведомости",
+   "published": 1796726624000
+  },
+  {
+   "title": "В Кремле отреагировали на ограничения на въезд в Европу атлетов России",
+   "url": "https://www.rbc.ru/sport/08/12/2026/6b17dc4614d6a1b0167d673b",
+   "source": "РБК",
+   "published": 1796726615000
+  },
+  {
+   "title": "Власти Ростовской области обсуждают с правительством поддержку портов из-за атак",
+   "url": "https://tass.ru/ekonomika/28395271",
+   "source": "ТАСС",
+   "published": 1796726613000
   }
  ]
 }
