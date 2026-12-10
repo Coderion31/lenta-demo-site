@@ -1,65 +1,65 @@
 {
- "updatedAt": "2026-12-09T21:59:02.444Z",
+ "updatedAt": "2026-12-10T10:15:53.085Z",
  "items": [
   {
-   "title": "AP: в Нигерии вооруженные люди похитили 25 школьников и убили учителя",
-   "url": "https://www.m24.ru/news/10122026/974140",
-   "source": "Москва 24",
-   "published": 1796853420000
-  },
-  {
-   "title": "Еврокубок: результаты на 9 октября",
-   "url": "https://www.championat.com/basketball/news-6733868-evrokubok-2026-2027-rezultaty-na-9-oktyabrya-kalendar-tablica.html",
-   "source": "Чемпионат",
-   "published": 1796853392000
-  },
-  {
-   "title": "Bloomberg: Моди и Карни объявят о торговой сделке и обмене разведданными",
-   "url": "https://vz.ru/news/2026/12/10/1486840.html",
-   "source": "Взгляд",
-   "published": 1796853378000
-  },
-  {
-   "title": "МИД России ведет переговоры о введении безвизового режима с рядом стран",
-   "url": "https://ria.ru/20261210/mid-2137362812.html",
-   "source": "РИА Новости",
-   "published": 1796853370000
-  },
-  {
-   "title": "Компания Nvidia подала властям США задержанный квартальный отчет",
-   "url": "https://vz.ru/news/2026/12/10/1486839.html",
-   "source": "Взгляд",
-   "published": 1796853349000
-  },
-  {
-   "title": "ПВО отражает атаку дронов на Невинномысск",
-   "url": "https://www.mk.ru/social/2026/12/10/pvo-otrazhaet-ataku-dronov-na-nevinnomyssk.html",
-   "source": "МК",
-   "published": 1796853340000
-  },
-  {
-   "title": "«Будё-Глимт» Хайкина разгромно проиграл «Лансу» в Лиге чемпионов",
-   "url": "https://russiatoday.ru/sport/news/1720952-lans-budyo-glimt-liga-chempionov?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+   "title": "Агент Гассиева: WBA выпустила резолюцию, что Мурат должен будет встретиться либо с Джошуа, либо с Фьюри",
+   "url": "https://russiatoday.ru/sport/news/1721206-gassiev-dzhoshua-fyuri-poedinok?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
    "source": "RT",
-   "published": 1796853327000
+   "published": 1796897736000
   },
   {
-   "title": "Госсекретарь США Рубио обвинил Зеленского в неблагодарности",
-   "url": "https://vz.ru/news/2026/12/10/1486838.html",
-   "source": "Взгляд",
-   "published": 1796853316000
+   "title": "Путин: у России достаточно низкий уровень госдолга",
+   "url": "https://russiatoday.ru/business/news/1721226-putin-gosdolg-ekonomika?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+   "source": "RT",
+   "published": 1796897720000
   },
   {
-   "title": "\"Реал\" обыграл \"Арсенал\" и первым вышел в 1/8 финала Лиги чемпионов",
-   "url": "https://tass.ru/sport/28401493",
-   "source": "ТАСС",
-   "published": 1796853311000
-  },
-  {
-   "title": "«Это не конкурс красоты». Макки высказался о подаче Эалы, приведя в пример Рыбакину",
-   "url": "https://www.championat.com/tennis/news-6733850-eto-ne-konkurs-krasoty-makki-vyskazalsya-o-podache-ealy-privedya-v-primer-rybakinu.html",
+   "title": "«Не всё идеально». Погачар рассказал о своём самочувствии после травмы",
+   "url": "https://www.championat.com/other/news-6734418-ne-vsyo-idealno-pogachar-rasskazal-o-svoyom-samochuvstvii-posle-travmy.html",
    "source": "Чемпионат",
-   "published": 1796853294000
+   "published": 1796897706000
+  },
+  {
+   "title": "Путин: Уровень государственного долга России составляет 19%",
+   "url": "https://life.ru/p/putin-uroven-gosudarstvennogo-dolga-rossii-sostavlyaet-19",
+   "source": "Life",
+   "published": 1796897667000
+  },
+  {
+   "title": "Путин: безработица в России может вырасти до 2,3% к концу года",
+   "url": "https://www.vedomosti.ru/society/news/2026/12/10/1419684-putin-bezrabotitsa",
+   "source": "Ведомости",
+   "published": 1796897663000
+  },
+  {
+   "title": "Путин допустил, что инфляция в России к концу году составит 7,7 процента",
+   "url": "https://ria.ru/20261210/inflyatsiya-2137476878.html",
+   "source": "РИА Новости",
+   "published": 1796897658000
+  },
+  {
+   "title": "FIFA не будет вручать Премию мира в этом году",
+   "url": "https://www.kommersant.ru/doc/9167937",
+   "source": "Коммерсантъ",
+   "published": 1796897657000
+  },
+  {
+   "title": "Путин уже час отвечает на обращения в ходе прямой линии",
+   "url": "https://ria.ru/20261210/putin--2137476779.html",
+   "source": "РИА Новости",
+   "published": 1796897646000
+  },
+  {
+   "title": "Путин заявил, что Россия не будет ограничивать экспорт зерна в 2026 году",
+   "url": "https://life.ru/p/putin-zayavil-chto-rossiya-ne-budet-ogranichivat-eksport-zerna-v-2026-godu",
+   "source": "Life",
+   "published": 1796897636000
+  },
+  {
+   "title": "Путин признал «известные сложности» с вывозом зерновых",
+   "url": "https://www.rbc.ru/rbcfreenews/6b1a7a5af6a5461dba6186df",
+   "source": "РБК",
+   "published": 1796897617000
   }
  ]
 }
