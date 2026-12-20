@@ -1,65 +1,65 @@
 {
- "updatedAt": "2026-12-20T09:43:21.815Z",
+ "updatedAt": "2026-12-20T15:31:31.847Z",
  "items": [
   {
-   "title": "Axios рассказал о «кошмаре безопасности» из‑за нового инструмента OpenAI",
-   "url": "https://www.rbc.ru/technology_and_media/20/12/2026/6b278a6a76188ac6a803713f",
-   "source": "РБК",
-   "published": 1797759704000
+   "title": "Германия — Тихая ночь по тарифу",
+   "url": "https://www.mknews.de/politics/2026/12/20/germaniya-tikhaya-noch-po-tarifu.html",
+   "source": "МК",
+   "published": 1797785311000
   },
   {
-   "title": "Костюков оценил возможность передачи Украине осужденных в РФ боевиков \"Азова\"",
-   "url": "https://tass.ru/armiya-i-opk/28436461",
+   "title": "Подозрение на бешенство у волчицы в кибуце Бейт-Кешет",
+   "url": "https://mkisrael.co.il/incident/2026/12/20/podozrenie-na-beshenstvo-u-volchicy-v-kibuce-beyt-keshet.html",
+   "source": "МК",
+   "published": 1797783883000
+  },
+  {
+   "title": "Возврат продукта: превышение пестицидов и инородные тела в чае",
+   "url": "https://mkisrael.co.il/incident/2026/12/20/vozvrat-produkta-prevyshenie-pesticidov-i-inorodnye-tela-v-chae.html",
+   "source": "МК",
+   "published": 1797783482000
+  },
+  {
+   "title": "Тимур Иванов в суде подтвердил, что совмещал госслужбу и бизнес",
+   "url": "https://russiatoday.ru/russia/news/1726216-timur-ivanov-sud?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+   "source": "RT",
+   "published": 1797780589000
+  },
+  {
+   "title": "Учёные выяснили, почему стресс стирает память женщинам",
+   "url": "https://www.mk.ru/science/2026/12/20/uchyonye-vyyasnili-pochemu-stress-stiraet-pamyat-zhenshhinam.html",
+   "source": "МК",
+   "published": 1797780581000
+  },
+  {
+   "title": "\"Лечче\" уволил главного тренера Ди Франческо",
+   "url": "https://ria.ru/20261220/di-2139899843.html",
+   "source": "РИА Новости",
+   "published": 1797780573000
+  },
+  {
+   "title": "В МИД России заявили о полученном Зеленским разрешении на терроризм",
+   "url": "https://lenta.ru/news/2026/12/20/v-mid-rossii-zayavili-o-poluchennom-zelenskim-razreshenii-na-terrorizm/",
+   "source": "Лента.ру",
+   "published": 1797780549000
+  },
+  {
+   "title": "Расчеты \"Рубикона тараном сбили тяжелые дроны-камикадзе ВСУ",
+   "url": "https://tass.ru/armiya-i-opk/28436835",
    "source": "ТАСС",
-   "published": 1797759655000
+   "published": 1797780530000
   },
   {
-   "title": "В Киргизии зарегистрировали девять претендентов на пост президента",
-   "url": "https://www.kommersant.ru/doc/9203868",
-   "source": "Коммерсантъ",
-   "published": 1797759647000
+   "title": "Тимур Иванов признал в суде, что совмещал госслужбу и бизнес",
+   "url": "https://tass.ru/obschestvo/28436837",
+   "source": "ТАСС",
+   "published": 1797780527000
   },
   {
-   "title": "Накладку перед речью Путина на коллегии Минобороны списали на человеческий фактор",
-   "url": "https://life.ru/p/nakladku-pered-rechyu-putina-na-kollegii-minoborony-spisali-na-chelovecheskiy",
-   "source": "Life",
-   "published": 1797759643000
-  },
-  {
-   "title": "Футболист «Реал Сосьедад» U21 был удалён за нарушение этических норм — The Athletic",
-   "url": "https://www.championat.com/football/news-6747848-futbolist-real-sosedad-u21-byl-udalyon-s-polya-za-narushenie-eticheskih-norm-the-athletic.html",
-   "source": "Чемпионат",
-   "published": 1797759625000
-  },
-  {
-   "title": "Hyundai подала пять заявок на регистрацию товарных знаков в России",
-   "url": "https://vz.ru/news/2026/12/20/1491456.html",
-   "source": "Взгляд",
-   "published": 1797759611000
-  },
-  {
-   "title": "Всегда есть рыба покрупнее: Политолог назвал «врага» демократов пострашнее Трампа",
-   "url": "https://life.ru/p/vsegda-est-ryba-pokrupnee-politolog-nazval-vraga-demokratov-postrashnee-trampa",
-   "source": "Life",
-   "published": 1797759593000
-  },
-  {
-   "title": "Купил за миллионы, продал за копейки: Китайские авто могут обесцениться",
-   "url": "https://life.ru/p/kupil-za-milliony-prodal-za-kopeyki-kitayskie-avto-mogut-obestsenitsya",
-   "source": "Life",
-   "published": 1797759539000
-  },
-  {
-   "title": "В ходе беспорядков сторонников Нетаньяху в Тель-Авиве ранено 43 полицейских",
-   "url": "https://vz.ru/news/2026/12/20/1491452.html",
-   "source": "Взгляд",
-   "published": 1797759510000
-  },
-  {
-   "title": "Собянин: школьники предлагают новые инженерные решения под городские задачи",
-   "url": "https://www.m24.ru/news/20122026/977967",
+   "title": "Дегтярев призвал переносить турниры IIHF в страны, готовые принять российских спортсменов",
+   "url": "https://www.m24.ru/news/20122026/978065",
    "source": "Москва 24",
-   "published": 1797759480000
+   "published": 1797780480000
   }
  ]
 }
