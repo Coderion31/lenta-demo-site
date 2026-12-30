@@ -1,65 +1,65 @@
 {
- "updatedAt": "2026-12-30T07:34:40.160Z",
+ "updatedAt": "2026-12-30T15:32:33.534Z",
  "items": [
   {
-   "title": "Иранская группировка «Катаиб Хезболла» подтвердила договор с Багдадом по оружию",
-   "url": "https://vz.ru/news/2026/12/30/1495708.html",
-   "source": "Взгляд",
-   "published": 1798615995000
-  },
-  {
-   "title": "В России созданы два 100-кубитных квантовых компьютера",
-   "url": "https://tass.ru/nauka/28466673",
-   "source": "ТАСС",
-   "published": 1798615959000
-  },
-  {
-   "title": "«Украина уже не жилец»: В СПЧ объяснили, почему Киев не сможет воевать бесконечно",
-   "url": "https://life.ru/p/ukraina-uzhe-ne-zhilets-v-spch-obyasnili-pochemu-kiev-ne-smozhet-voevat",
-   "source": "Life",
-   "published": 1798615957000
-  },
-  {
-   "title": "«Ложь и лицемерие». Томас Бах — о мнении, что спорт не связан с деньгами и политикой",
-   "url": "https://www.championat.com/other/news-6759912-lozh-i-licemerie-tomas-bah-o-mnenii-chto-sport-ne-svyazan-s-dengami-i-politikoj.html",
-   "source": "Чемпионат",
-   "published": 1798615950000
-  },
-  {
-   "title": "Губернатор рассказал о последствиях атаки на Валуйки Белгородской области",
-   "url": "https://ria.ru/20261230/valuyki-2142397310.html",
-   "source": "РИА Новости",
-   "published": 1798615940000
-  },
-  {
-   "title": "Reuters: К ключевым фигурам власти Кубы отнесли Диас-Канеля и Рауля Кастро",
-   "url": "https://vz.ru/news/2026/12/30/1495707.html",
-   "source": "Взгляд",
-   "published": 1798615936000
-  },
-  {
-   "title": "«Да пёс с ним»: Захарова придумала решение британских разборок из-за кота Ларри",
-   "url": "https://life.ru/p/da-pes-s-nim-zaharova-pridumala-reshenie-britanskih-razborok-iz-za-kota-larri",
-   "source": "Life",
-   "published": 1798615934000
-  },
-  {
-   "title": "В Госдуме рассказали, как новогодние салаты могут навредить здоровью",
-   "url": "https://ria.ru/20261230/gosduma-2142397142.html",
-   "source": "РИА Новости",
-   "published": 1798615925000
-  },
-  {
-   "title": "Потапа и Настю Каменских затравили на Украине из-за российских артистов",
-   "url": "https://lenta.ru/news/2026/12/30/potapa-i-nastyu-kamenskih-zatravili-na-ukraine-iz-za-rossiyskih-artistov/",
-   "source": "Лента.ру",
-   "published": 1798615870000
-  },
-  {
-   "title": "Член СПЧ Ашманов рассказал о главных итогах развития ИИ в 2026 году",
-   "url": "https://russiatoday.ru/science/news/1730699-itogi-razvitie-ii-2026?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+   "title": "Бородавко назвал «Тур де Ски» серьёзным испытанием для молодых российских лыжников",
+   "url": "https://russiatoday.ru/sport/news/1731000-borodavko-tur-de-ski-rossiyane?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
    "source": "RT",
-   "published": 1798615861000
+   "published": 1798644725000
+  },
+  {
+   "title": "Ушаков: Путин поделился с Трампом соображениями о ситуации вокруг Кубы",
+   "url": "https://russiatoday.ru/world/news/1730994-putin-tramp-kuba?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+   "source": "RT",
+   "published": 1798644689000
+  },
+  {
+   "title": "Новый год с астрологами и Рождество с пряниками. Тест на знание традиций",
+   "url": "https://www.rbc.ru/society/30/12/2026/6b180f2c41e1c7682169c340",
+   "source": "РБК",
+   "published": 1798644680000
+  },
+  {
+   "title": "Собянин открыл уникальный «мост-парус» через Москву-реку",
+   "url": "https://russiatoday.ru/russia/news/1730944-sobyanin-most-parus?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+   "source": "RT",
+   "published": 1798644662000
+  },
+  {
+   "title": "Лифтостроительный завод Серпухова выходит на новый уровень",
+   "url": "https://serp.mk.ru/social/2026/12/30/liftostroitelnyy-zavod-serpukhova-vykhodit-na-novyy-uroven.html",
+   "source": "МК",
+   "published": 1798644655000
+  },
+  {
+   "title": "Врач назвала признаки одновременного заражения ковидом и гриппом",
+   "url": "https://russiatoday.ru/russia/news/1730972-priznaki-zarazheniye-kovid-gripp?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+   "source": "RT",
+   "published": 1798644645000
+  },
+  {
+   "title": "Госавтоинспекция напомнила запорожским школьникам о зимней дорожной безопасности",
+   "url": "https://www.mk-zap.ru/social/2026/12/30/gosavtoinspekciya-napomnila-zaporozhskim-shkolnikam-o-zimney-dorozhnoy-bezopasnosti.html",
+   "source": "МК",
+   "published": 1798644637000
+  },
+  {
+   "title": "«Мы все очень воодушевлены». Защитник «Комо» Ян Коуто — о выступлении команды в ЛЧ",
+   "url": "https://www.championat.com/football/news-6760504-my-vse-ochen-voodushevleny-zaschitnik-komo-yan-kouto-o-vystuplenii-komandy-v-lch.html",
+   "source": "Чемпионат",
+   "published": 1798644637000
+  },
+  {
+   "title": "Ведев назвал гонку зарплат проблемой для экономики на ближайшие три года",
+   "url": "https://www.rbc.ru/economics/30/12/2026/6b34d35ae6153346c5c598de",
+   "source": "РБК",
+   "published": 1798644633000
+  },
+  {
+   "title": "Израильский дрон атаковал автобус с оружием для &#34;Хезболлы&#34;",
+   "url": "https://www.mk.ru/politics/2026/12/30/izrailskiy-dron-atakoval-avtobus-s-oruzhiem-dlya-khezbolly.html",
+   "source": "МК",
+   "published": 1798644630000
   }
  ]
 }
